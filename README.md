@@ -1,16 +1,23 @@
-## Hi there 👋
+## Emmanuel Okon
+Data and Analytics Engineer. Systems Architect. Lagos, Nigeria.
 
-<!--
-**23manuel/23manuel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build intelligence engines that assist businesses in making data driven decisions. My work focuses on the intersection of clean code, relational data, and business strategy.
 
-Here are some ideas to get you started:
+Current Focus
+Currently architecting lead pipelines and CRM systems for the real estate sector. Developing Washh, a business operating system for SME workflow automation and revenue protection. Engineering predictive models to identify high value market opportunities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Expertise
+Ask me about business process automation, SQL optimization, and behavioral data analytics.
+
+Technical Stack
+  *   Languages: Python, SQL.
+  *   Data and ML: PostgreSQL, Microsoft Azure ML, XGBoost, Scikit Learn, Pandas, NumPy.
+  *   Tools: Power BI, Docker, Streamlit, Git.
+
+Professional Impact
+  *   Eliminated 15 hours of manual reporting per week through SQL automation.
+  *   Migrated fragmented SME records to PostgreSQL for full operational transparency.
+  *   Identified high value joint venture opportunities through independent market data mapping.
+
+Contact
+Reach me at emmanuel.okon23@outlook.com or on LinkedIn at in/3mmanuel.
