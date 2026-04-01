@@ -21,5 +21,3 @@ Professional Impact
 
 Contact
 Reach me at emmanuel.okon23@outlook.com or on LinkedIn at in/3mmanuel
-..
-Interract with 'Customer Intelligence & LTV Radar': https://customer-intelligence23.streamlit.app/
