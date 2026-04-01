@@ -1,23 +1,66 @@
-## Emmanuel Okon
-Data and Analytics Engineer. Systems Architect. Lagos, Nigeria.
+# Emmanuel Okon
 
-I build intelligence engines that assist businesses in making data driven decisions. My work focuses on the intersection of clean code, relational data, and business strategy.
+Data & Machine Learning Engineer focused on building behavioral intelligence systems.
 
-Current Focus
-Currently architecting lead pipelines and CRM systems for the real estate sector. Developing Washh, a business operating system for SME workflow automation and revenue protection. Engineering predictive models to identify high value market opportunities.
+My work sits at the intersection of transactional data, machine learning, and business strategy.  
+I design pipelines that transform raw operational data into systems that identify high-value customers, detect anomalies, and forecast revenue.
 
-Expertise
-Ask me about business process automation, SQL optimization, and behavioral data analytics.
+Most of my projects simulate real production environments — combining data engineering, feature pipelines, clustering systems, and specialized machine learning models.
 
-Technical Stack
-  *   Languages: Python, SQL.
-  *   Data and ML: PostgreSQL, Microsoft Azure ML, XGBoost, Scikit Learn, Pandas, NumPy.
-  *   Tools: Power BI, Docker, Streamlit, Git.
+Current areas of work include:
 
-Professional Impact
-  *   Eliminated 15 hours of manual reporting per week through SQL automation.
-  *   Migrated fragmented SME records to PostgreSQL for full operational transparency.
-  *   Identified high value joint venture opportunities through independent market data mapping.
+• Customer intelligence and behavioral segmentation  
+• Lifetime value forecasting systems  
+• Fraud and anomaly detection pipelines  
+• Revenue analytics for PropTech and SME operations
 
+## Current Focus
+
+• Architecting ML-powered customer intelligence systems  
+• Building Washh — an operations OS for SME workflow automation  
+• Designing revenue intelligence pipelines for real estate and PropTech operations
+
+## Areas of Expertise
+
+• Behavioral segmentation using unsupervised learning  
+• Revenue prediction and lifetime value modeling  
+• Data pipeline design for large transactional datasets  
+• SQL-based operational intelligence systems
+
+## Systems I've Built
+
+Customer Intelligence ML Platform  
+Behavioral segmentation, fraud detection, and specialist CLV forecasting agents.
+
+Dubai Wealth Radar  
+Behavioral transaction analysis system identifying high-net-worth individuals using time-decayed vectors.
+
+Washh Laundry OS  
+Operational intelligence system for SME workflow automation and revenue protection.
+
+## Technical Stack
+
+Languages  
+Python, SQL
+
+Data & Machine Learning  
+XGBoost, Scikit-Learn, Behavioral Segmentation, Feature Engineering, Predictive Modeling
+
+Data Systems  
+PostgreSQL, Pandas, Polars, Large Transaction Dataset Processing
+
+Automation & Workflow Systems  
+n8n, Zoho CRM, Notion Integrations
+
+Infrastructure & Deployment  
+Docker, Streamlit, Git
+
+Cloud Platforms  
+Microsoft Azure ML
+
+AI Development Tools  
+Llama 3, Gemini, Claude, ChatGPT, GitHub Copilot
+
+____________________________
 Contact
 Reach me at emmanuel.okon23@outlook.com or on LinkedIn at in/3mmanuel
