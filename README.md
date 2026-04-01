@@ -20,4 +20,5 @@ Professional Impact
   *   Identified high value joint venture opportunities through independent market data mapping.
 
 Contact
-Reach me at emmanuel.okon23@outlook.com or on LinkedIn at in/3mmanuel.
+Reach me at emmanuel.okon23@outlook.com or on LinkedIn at in/3mmanuel
+Interract with 'Customer Intelligence & LTV Radar': https://customer-intelligence23.streamlit.app/
