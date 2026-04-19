@@ -50,7 +50,7 @@ Data Systems
 PostgreSQL, Pandas, Polars, Large Transaction Dataset Processing
 
 Automation & Workflow Systems  
-n8n, Zoho CRM, Notion Integrations
+n8n, Zoho CRM, Notion Integrations, API Integration
 
 Infrastructure & Deployment  
 Docker, Streamlit, Git
